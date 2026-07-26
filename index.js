@@ -7,7 +7,7 @@ const client = new Client();
 const TOKEN = process.YOUR_TOKEN_HERE || process.env.TOKEN;
 
 // ضع أيدي الروم الصوتي وأيدي السيرفر هنا (عادي تبقى هنا مو سرية)
-const CHANNEL_ID = "1531037016018391190";
+const CHANNEL_ID = "1531052154939375918";
 const GUILD_ID = "930396594409467925";
 
 client.on('ready', async () => {
