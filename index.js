@@ -4,10 +4,10 @@ const { joinVoiceChannel } = require('@discordjs/voice');
 const client = new Client();
 
 // ضع توكن حسابك هنا
-const TOKEN = "MTI4MzExNDMxNDQ1NDAwNzkyMA.GqkKDw.d4htacKCXqtSwTnGOXCIKi5PM73NBTykFRHNug";
+const TOKEN = "MTI4MzExNDMxNDQ1NDAwNzkyMA.GrYtSr.u4BAr-KcqGMgDI4HyOZtII3qU_juspfQKvSmsE";
 
 // ضع أيدي الروم الصوتي وأيدي السيرفر هنا
-const CHANNEL_ID = "1531037016018391190";
+const CHANNEL_ID = "1531047494811652196";
 const GUILD_ID = "930396594409467925";
 
 client.on('ready', async () => {
